@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nose Touch Detection</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="script.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@mediapipe/camera_utils@0.3/camera_utils.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@mediapipe/holistic@0.5/holistic.js"></script>
+</head>
+<body>
+  <div class="container">
+    <h1>Nose Touch Detection</h1>
+    <div class="video-wrapper">
+      <video id="video" playsinline autoplay muted></video>
+      <canvas id="overlay"></canvas>
+      <div id="alert" class="alert hidden">
+        <span class="alert-text">ALERT: Finger touching nose!</span>
+        <span class="alert-icon">!</span>
+      </div>
+    </div>
+    <div class="controls">
+      <button id="toggle">Start</button>
+      <span id="status">Idle</span>
+    </div>
+    <p class="hint">Allow camera permissions. Press Q to stop.</p>
+  </div>
+</body>
+</html>
+
